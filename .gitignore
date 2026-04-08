@@ -1,0 +1,12 @@
+# Налаштування редактора коду (VS Code)
+.vscode/
+
+# Системні файли macOS
+.DS_Store
+
+# Системні файли Windows
+Thumbs.db
+Desktop.ini
+
+# Локальні лог-файли
+*.log

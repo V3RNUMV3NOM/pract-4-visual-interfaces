@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Master - Boost Your Productivity</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Task Master</div>
+                <ul class="nav-links">
+                    <li><a href="#why-us">Why Us</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" class="btn-login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Boost Your Productivity</h1>
+                <p>Manage your tasks effortlessly, keep track of your progress, and achieve your goals with our intuitive task manager.</p>
+                <a href="#contact" id="try-free-btn" class="btn-primary">Try for Free</a>
+            </div>
+        </section>
+
+        <section id="why-us" class="features-section">
+            <div class="container">
+                <h2>Why Choose Our App?</h2>
+                <p class="subtitle">Discover the features that set us apart</p>
+                
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon"></div>
+                        <h3>Simple Interface</h3>
+                        <p>Our clean and intuitive design makes it easy to p...</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"></div>
+                        <h3>Real-time Collaboration</h3>
+                        <p>Work together with others in real-time for increased...</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"></div>
+                        <h3>Progress Tracking</h3>
+                        <p>Keep an eye on your progress and stay motiva...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section bg-light">
+            <div class="container">
+                <h2>Features Included</h2>
+                
+                <div class="cards-grid">
+                    <div class="card card-large">
+                        <h3>Task Organizer</h3>
+                        <p>Organize tasks with ease</p>
+                    </div>
+                    <div class="card card-large">
+                        <h3>Calendar Sync</h3>
+                        <p>Sync with Google Calendar</p>
+                    </div>
+                    <div class="card card-large">
+                        <h3>Reminders and Alerts</h3>
+                        <p>Never miss a deadline</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="features-section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <p class="subtitle">Leave your request and we will contact you</p>
+                
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Ім'я:</label>
+                        <input type="text" id="name" class="form-control" placeholder="Введіть ваше ім'я">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" class="form-control" placeholder="Введіть ваш email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Повідомлення:</label>
+                        <textarea id="message" class="form-control" rows="4" placeholder="Ваше повідомлення..."></textarea>
+                    </div>
+                    
+                    <div id="error-message" class="message-box error" style="display: none;"></div>
+                    <div id="success-message" class="message-box success" style="display: none;"></div>
+                    
+                    <button type="submit" class="btn-primary">Відправити</button>
+                </form>
+
+                <h3 style="margin-top: 40px;">Останні запити:</h3>
+                <div id="requests-list" class="cards-grid">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Task Master. All Rights Reserved</p>
+            <p>Follow us on social media: Facebook, Twitter, Instagram, LinkedIn</p>
+        </div>
+    </footer>
+
+</body>
+</html>
